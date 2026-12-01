@@ -40,7 +40,8 @@
     "REUSE.toml",
     "module.yaml",
     "scripts/check-delivery-manifest.php",
-    "scripts/analyse.php"
+    "scripts/analyse.php",
+    ".github/workflows/larena-package-ci.yml"
   ],
   "forbidden_files": [
     "config/*",
